@@ -1,3 +1,5 @@
+
+
 # Web Value Tracker
 
 Track any value on the web and get notified when it changes. Example: ebay, amazon prices, etc.
@@ -13,4 +15,4 @@ It can be used to track anything that you can fetch using a CSS-selector.
 | ebay    | Product Price | `div.x-price-primary span.ux-textspans` |
 
 ## ScreenShot
-<img src=".readme\web-value-tracker.jpg"/>
+<img src=".readme/web-value-tracker.jpg"/>
